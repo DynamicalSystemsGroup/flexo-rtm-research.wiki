@@ -4,6 +4,8 @@
 
 > Design, research synthesis, and decision rationale for the `flexo-rtm` standards + software repo.
 
+> **This wiki is a published mirror.** Source of truth: [`wiki/` in the main repo](https://github.com/dynamicalsystemsgroup/flexo-rtm-research/tree/main/wiki). To suggest changes, open a PR against the main repo — see [CONTRIBUTING.md](https://github.com/dynamicalsystemsgroup/flexo-rtm-research/blob/main/CONTRIBUTING.md).
+
 ## What this is
 
 `flexo-rtm-research` is the design-and-rationale companion to the forthcoming `flexo-rtm` standards + software repo — a verifiable self-certification protocol for bidirectional requirements traceability of SysMLv2 models, anchored in open source and self-hostable on Flexo MMS.
